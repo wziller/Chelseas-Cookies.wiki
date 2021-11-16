@@ -18,6 +18,8 @@ Ref: "Users"."id" < "Reviews"."user_id"
 
 Ref: "Users"."id" < "Orders"."id"
 
+Ref: "Users"."id" < "Custom_Orders"."user_id"
+
 | Orders                             | data types | constraints               |
 |------------------------------------|------------|---------------------------|
 | id                                 | integer    | [pk, increment, not null] |
@@ -43,6 +45,8 @@ Ref: "Order_Details"."product_id" > "Products"."id"
 | created_at  | timestamp  | [not null]                |
 | updated_at  | timestamp  | [not null]                |
 
+
+
 | Order_Details                   | Data Types | Constraints               |
 |---------------------------------|------------|---------------------------|
 | id                              | integer    | [pk, increment, not null] |
@@ -63,6 +67,8 @@ Ref: "Order_Details"."product_id" > "Products"."id"
 | created_at | timestamp  | [not null]                |
 | updated_at | timestamp  | [not null]                |
 
+Ref: "Reviews"."product_id" < "Products"."id"
+
 
 | Gallery    | Data Types | Constraints               |
 |------------|------------|---------------------------|
@@ -72,11 +78,15 @@ Ref: "Order_Details"."product_id" > "Products"."id"
 | created_at | timestamp  | [not null]                |
 | updated_at | timestamp  | [not null]                |
 
+Ref: "Gallery"."product_id" < "Products"."id"
+
 | Product_Categories | Data Types | Constraints               |
 |--------------------|------------|---------------------------|
 | id                 | integer    | [pk, increment, not null] |
 | product_id         | integer    |                           |
 | category           | text       |                           |
+
+Ref: "Products"."category" > "Product_Categories"."id"
 
 | Custom_Orders                      | Data Types | Constraints              |
 |------------------------------------|------------|--------------------------|
@@ -89,6 +99,10 @@ Ref: "Order_Details"."product_id" > "Products"."id"
 | suggestion_images text             | text       | [not null]               |
 | created_at timestamp               | timestamp  |                          |
 | updated_at timestamp               | timestamp  |                          |
+
+Ref: "Custom_Orders"."options" < "Custom_Options"."id"
+
+Ref: "Custom_Options"."color_ids" > "Colors"."id"
 
 | Custom_Options | Data Types | Constraint                |
 |----------------|------------|---------------------------|
@@ -114,3 +128,5 @@ Ref: "Order_Details"."product_id" > "Products"."id"
 | name        | text       | [not null]                |
 | description | text       | [not null]                |
 | extra_cost  | integer    | [not null]                |
+
+Ref: "Types"."id" < "Custom_Options"."type_id"
