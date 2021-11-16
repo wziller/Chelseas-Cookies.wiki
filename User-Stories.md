@@ -95,7 +95,9 @@ As a User, I would like to see at least basic styling on the signup and login fo
 - [ ] Sign up and Login forms have been styled appropriately. 
 
 
-Create User Story for Feature A
+As a logged in user I want to be able to view a single task that I have created.
+* When I'm on the task(s) page: I can view the content of the task and associated notes and tags.
+* * So that I can assess the stage of completion, and ensuring there is enough time remaining before due date.
 Read User Story for Feature A
 Update User Story for Feature A
 Delete User Story for Feature A
