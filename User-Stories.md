@@ -94,8 +94,8 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
 
-### User Stories
-##Orders
+##  User Stories
+### Orders
 As a logged in user I want to be able to order standard cookie from the menu or a custom cookie that I have created.
 * When I'm on the menu page: I can create a new order.
   * So that I receive the product I want to buy and follow up on the progress of the order.
@@ -112,7 +112,7 @@ As a logged in user I want to be able to delete a current order that I have crea
 * When I'm on the orders page: I can delete or cancel a current order.
   * So that I can cancel an order in the case of changing circumstances.
 
-##Reviews
+### Reviews
 As a logged in user I want to be able to order standard cookie from the menu or a custom cookie that I have created.
 * When I'm on the menu page: I can create a new order.
   * So that I receive the product I want to buy and follow up on the progress of the order.
