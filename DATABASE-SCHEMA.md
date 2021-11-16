@@ -26,3 +26,13 @@
 | created_at                         | timestamp  |                           |
 | updated_at                         | timestamp  |                           |
 
+| Products    | Data Types | Constraints               |
+|-------------|------------|---------------------------|
+| id          | integer    | [pk, increment, not null] |
+| name        | text       | [not null]                |
+| description | text       | [not null]                |
+| category    | text       | [not null]                |
+| price       | integer    | [not null]                |
+| created_at  | timestamp  | [not null]                |
+| updated_at  | timestamp  | [not null]                |
+
