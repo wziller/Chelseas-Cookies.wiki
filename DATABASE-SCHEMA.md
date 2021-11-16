@@ -36,3 +36,13 @@
 | created_at  | timestamp  | [not null]                |
 | updated_at  | timestamp  | [not null]                |
 
+| Order_Details                   | Data Types | Constraints               |
+|---------------------------------|------------|---------------------------|
+| id                              | integer    | [pk, increment, not null] |
+| order_id integer [not null]     | integer    | [not null]                |
+| product_id integer [not null]   | integer    | [not null]                |
+| quantity integer [not null]     | integer    | [not null]                |
+| price integer [not null]        | integer    | [not null]                |
+| created_at timestamp [not null] | timestamp  | [not null]                |
+| updated_at timestamp [not null] | timestamp  | [not null]                |
+
