@@ -1,6 +1,6 @@
 ![](https://github.com/wziller/Chelseas-Cookies/blob/77192e21892e74b41d056d5b25abff57b68ebe72/DB%20Schema.png)
 
-| Table Users { |           |                           |
+| Users         | data types| constraints               |
 |---------------|-----------|---------------------------|
 | id            | integer   | [pk, increment, not null] |
 | firstName     | varchar   | [not null]                |
@@ -13,5 +13,16 @@
 | administrator | boolean   | [not null]                |
 | created_at    | timestamp |                           |
 | updated_at    | timestamp |                           |
-| }             |           |                           |
+
+
+| Orders                             | data types | constraints               |
+|------------------------------------|------------|---------------------------|
+| id                                 | integer    | [pk, increment, not null] |
+| user_id                            | integer    | [not null]                |
+| details                            | integer    | [not null]                |
+| delivery_date                      | timestamp  | [not null]                |
+| delivery_address                   | text       | [not null]                |
+| complete boolean                   | boolean    |                           |
+| created_at                         | timestamp  |                           |
+| updated_at                         | timestamp  |                           |
 
