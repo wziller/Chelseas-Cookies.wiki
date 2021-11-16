@@ -46,3 +46,12 @@
 | created_at timestamp [not null] | timestamp  | [not null]                |
 | updated_at timestamp [not null] | timestamp  | [not null]                |
 
+| Reviews    | Data Types | Constraints               |
+|------------|------------|---------------------------|
+| id         | integer    | [pk, increment, not null] |
+| user_id    | integer    | [not null]                |
+| product_id | integer    | [not null]                |
+| content    | text       | [not null]                |
+| rating     | integer    | [not null]                |
+| created_at | timestamp  | [not null]                |
+| updated_at | timestamp  | [not null]                |
