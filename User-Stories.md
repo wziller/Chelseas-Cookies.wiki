@@ -116,20 +116,20 @@ As a logged in user I want to be able to delete a current order that I have crea
   * So that I can cancel an order in the case of changing circumstances.
 
 ### Reviews
-As a logged in user I want to be able to order standard cookie from the menu or a custom cookie that I have created.
-* When I'm on the menu page: I can create a new order.
-  * So that I receive the product I want to buy and follow up on the progress of the order.
+As a logged in user I want to be able to review a previous cookie order I have created.
+* When I'm on the orders page: I can create a new review for a previous order.
+  * So that I acknowledge the quality of the product I bought and inform others.
 
-As a logged in user I want to be able to view current and past orders that I have made.
-* When I'm on the orders page: I can view current and past orders.
-  * So that I can follow the progress of an order or reorder a past purchase.
+As a logged in user I want to be able to view reviews of products that I am interested in.
+* When I'm on the products page: I can view product reviews created by others.
+  * So that I can make an informed purchase of the item I am interested in.
 
-As a logged in user I want to be able to update a current order that I have created.
-* When I'm on the orders page: I can change a current order.
-  * So that I can correct an errors made during the purchase process.
+As a logged in user I want to be able to update a review that I have created.
+* When I'm on the products page: I can change a review I have previously written.
+  * So that I can correct an errors made during the writing process.
 
-As a logged in user I want to be able to delete a current order that I have created.
-* When I'm on the orders page: I can delete or cancel a current order.
-  * So that I can cancel an order in the case of changing circumstances.
+As a logged in user I want to be able to delete a review I have created.
+* When I'm on the products page: I can delete a review I have written.
+  * So that I can so that my opinion can no longer be read by others.
 
 
