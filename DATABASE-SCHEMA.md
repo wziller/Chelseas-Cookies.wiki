@@ -64,3 +64,21 @@
 | image text | text       | [not null]                |
 | created_at | timestamp  | [not null]                |
 | updated_at | timestamp  | [not null]                |
+
+| Product_Categories | Data Types | Constraints               |
+|--------------------|------------|---------------------------|
+| id                 | integer    | [pk, increment, not null] |
+| product_id         | integer    |                           |
+| category           | text       |                           |
+
+| Custom_Orders                      | Data Types | Constraints              |
+|------------------------------------|------------|--------------------------|
+| id integer                         | integer    | [pk, increment not null] |
+| user_id integer [not null]         | integer    | [not null]               |
+| description text [not null]        | text       | [not null]               |
+| options integer [not null]         | integer    | [not null]               |
+| delivery_date timestamp [not null] | timestamp  | [not null]               |
+| delivery_address text [not null]   | text       | [not null]               |
+| suggestion_images text             | text       | [not null]               |
+| created_at timestamp               | timestamp  |                          |
+| updated_at timestamp               | timestamp  |                          |
