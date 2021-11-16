@@ -110,15 +110,15 @@ Ref: "Products"."category" > "Product_Categories"."id"
 
 | Custom_Orders                      | Data Types | Constraints              |
 |------------------------------------|------------|--------------------------|
-| id integer                         | integer    | [pk, increment not null] |
-| user_id integer [not null]         | integer    | [not null]               |
-| description text [not null]        | text       | [not null]               |
-| options integer [not null]         | integer    | [not null]               |
-| delivery_date timestamp [not null] | timestamp  | [not null]               |
-| delivery_address text [not null]   | text       | [not null]               |
-| suggestion_images text             | text       | [not null]               |
-| created_at timestamp               | timestamp  |                          |
-| updated_at timestamp               | timestamp  |                          |
+| id                                 | integer    | [pk, increment not null] |
+| user_id                            | integer    | [not null]               |
+| description                        | text       | [not null]               |
+| options                            | integer    | [not null]               |
+| delivery_date                      | timestamp  | [not null]               |
+| delivery_address                   | text       | [not null]               |
+| suggestion_images                  | text       | [not null]               |
+| created_at                         | timestamp  |                          |
+| updated_at                         | timestamp  |                          |
 
 Ref: "Custom_Orders"."options" < "Custom_Options"."id"
 
@@ -131,8 +131,8 @@ Ref: "Custom_Options"."color_ids" > "Colors"."id"
 | id             | integer    | [pk, increment, not null] |
 | type_id        | text       |                           |
 | color_ids      | integer    |                           |
-| gold boolean   | boolean    | [not null]                |
-| logo boolean   | boolean    | [not null]                |
+| gold           | boolean    | [not null]                |
+| logo           | boolean    | [not null]                |
 | custom_shape   | boolean    | [not null]                |
 | air_brushing   | boolean    | [not null]                |
 | logo_image     | text       |                           |
