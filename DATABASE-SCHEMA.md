@@ -31,10 +31,10 @@ Ref: "Users"."id" < "Custom_Orders"."user_id"
 |------------------------------------|------------|---------------------------|
 | id                                 | integer    | [pk, increment, not null] |
 | user_id                            | integer    | [not null]                |
-| details                            | integer    | [not null]                |
+| details_id                         | integer    | [not null]                |
 | delivery_date                      | timestamp  | [not null]                |
 | delivery_address                   | text       | [not null]                |
-| complete boolean                   | boolean    |                           |
+| complete                           | boolean    |                           |
 | created_at                         | timestamp  |                           |
 | updated_at                         | timestamp  |                           |
 
