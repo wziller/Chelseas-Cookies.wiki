@@ -94,6 +94,7 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
 
+### User Stories
 ##Orders
 As a logged in user I want to be able to order standard cookie from the menu or a custom cookie that I have created.
 * When I'm on the menu page: I can create a new order.
