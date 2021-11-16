@@ -14,6 +14,9 @@
 | created_at    | timestamp |                           |
 | updated_at    | timestamp |                           |
 
+Ref: "Users"."id" < "Reviews"."user_id"
+
+Ref: "Users"."id" < "Orders"."id"
 
 | Orders                             | data types | constraints               |
 |------------------------------------|------------|---------------------------|
@@ -25,6 +28,10 @@
 | complete boolean                   | boolean    |                           |
 | created_at                         | timestamp  |                           |
 | updated_at                         | timestamp  |                           |
+
+Ref: "Order_Details"."order_id" > "Orders"."id"
+
+Ref: "Order_Details"."product_id" > "Products"."id"
 
 | Products    | Data Types | Constraints               |
 |-------------|------------|---------------------------|
@@ -82,3 +89,28 @@
 | suggestion_images text             | text       | [not null]               |
 | created_at timestamp               | timestamp  |                          |
 | updated_at timestamp               | timestamp  |                          |
+
+| Custom_Options | Data Types | Constraint                |
+|----------------|------------|---------------------------|
+| id             | integer    | [pk, increment, not null] |
+| type_id        | text       |                           |
+| color_ids      | integer    |                           |
+| gold boolean   | boolean    | [not null]                |
+| logo boolean   | boolean    | [not null]                |
+| custom_shape   | boolean    | [not null]                |
+| air_brushing   | boolean    | [not null]                |
+| logo_image     | text       |                           |
+
+| Colors     | Data Types | Constraints               |
+|------------|------------|---------------------------|
+| id         | integer    | [pk, increment, not null] |
+| name       | text       | [not null]                |
+| extra_cost | integer    | [not null]                |
+
+
+| Types       | Data Types | Constraits                |
+|-------------|------------|---------------------------|
+| id          | integer    | [pk, increment, not null] |
+| name        | text       | [not null]                |
+| description | text       | [not null]                |
+| extra_cost  | integer    | [not null]                |
