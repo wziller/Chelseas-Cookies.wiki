@@ -20,6 +20,10 @@ Ref: "Users"."id" < "Orders"."id"
 
 Ref: "Users"."id" < "Custom_Orders"."user_id"
 
+
+***
+
+
 | Orders                             | data types | constraints               |
 |------------------------------------|------------|---------------------------|
 | id                                 | integer    | [pk, increment, not null] |
@@ -35,6 +39,9 @@ Ref: "Order_Details"."order_id" > "Orders"."id"
 
 Ref: "Order_Details"."product_id" > "Products"."id"
 
+
+***
+
 | Products    | Data Types | Constraints               |
 |-------------|------------|---------------------------|
 | id          | integer    | [pk, increment, not null] |
@@ -47,6 +54,8 @@ Ref: "Order_Details"."product_id" > "Products"."id"
 
 
 
+***
+
 | Order_Details                   | Data Types | Constraints               |
 |---------------------------------|------------|---------------------------|
 | id                              | integer    | [pk, increment, not null] |
@@ -56,6 +65,9 @@ Ref: "Order_Details"."product_id" > "Products"."id"
 | price integer [not null]        | integer    | [not null]                |
 | created_at timestamp [not null] | timestamp  | [not null]                |
 | updated_at timestamp [not null] | timestamp  | [not null]                |
+
+
+***
 
 | Reviews    | Data Types | Constraints               |
 |------------|------------|---------------------------|
