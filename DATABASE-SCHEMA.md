@@ -55,3 +55,12 @@
 | rating     | integer    | [not null]                |
 | created_at | timestamp  | [not null]                |
 | updated_at | timestamp  | [not null]                |
+
+
+| Gallery    | Data Types | Constraints               |
+|------------|------------|---------------------------|
+| id         | integer    | [pk, increment, not null] |
+| product_id | integer    | [not null]                |
+| image text | text       | [not null]                |
+| created_at | timestamp  | [not null]                |
+| updated_at | timestamp  | [not null]                |
