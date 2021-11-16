@@ -94,17 +94,38 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
 
+##Orders
+As a logged in user I want to be able to order standard cookie from the menu or a custom cookie that I have created.
+* When I'm on the menu page: I can create a new order.
+  * So that I receive the product I want to buy and follow up on the progress of the order.
 
-As a logged in user I want to be able to view a single task that I have created.
-* When I'm on the task(s) page: I can view the content of the task and associated notes and tags.
-  * So that I can assess the stage of completion, and ensuring there is enough time remaining before due date.
-Read User Story for Feature A
-Update User Story for Feature A
-Delete User Story for Feature A
+As a logged in user I want to be able to view current and past orders that I have made.
+* When I'm on the orders page: I can view current and past orders.
+  * So that I can follow the progress of an order or reorder a past purchase.
 
-Create User Story for Feature B
-Read User Story for Feature B
-Update User Story for Feature B
-Delete User Story for Feature B
+As a logged in user I want to be able to update a current order that I have created.
+* When I'm on the orders page: I can change a current order.
+  * So that I can correct an errors made during the purchase process.
+
+As a logged in user I want to be able to delete a current order that I have created.
+* When I'm on the orders page: I can delete or cancel a current order.
+  * So that I can cancel an order in the case of changing circumstances.
+
+##Reviews
+As a logged in user I want to be able to order standard cookie from the menu or a custom cookie that I have created.
+* When I'm on the menu page: I can create a new order.
+  * So that I receive the product I want to buy and follow up on the progress of the order.
+
+As a logged in user I want to be able to view current and past orders that I have made.
+* When I'm on the orders page: I can view current and past orders.
+  * So that I can follow the progress of an order or reorder a past purchase.
+
+As a logged in user I want to be able to update a current order that I have created.
+* When I'm on the orders page: I can change a current order.
+  * So that I can correct an errors made during the purchase process.
+
+As a logged in user I want to be able to delete a current order that I have created.
+* When I'm on the orders page: I can delete or cancel a current order.
+  * So that I can cancel an order in the case of changing circumstances.
 
 
