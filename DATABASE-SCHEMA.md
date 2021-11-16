@@ -1,5 +1,8 @@
 ![](https://github.com/wziller/Chelseas-Cookies/blob/77192e21892e74b41d056d5b25abff57b68ebe72/DB%20Schema.png)
 
+
+***
+
 | Users         | data types| constraints               |
 |---------------|-----------|---------------------------|
 | id            | integer   | [pk, increment, not null] |
@@ -81,6 +84,7 @@ Ref: "Order_Details"."product_id" > "Products"."id"
 
 Ref: "Reviews"."product_id" < "Products"."id"
 
+***
 
 | Gallery    | Data Types | Constraints               |
 |------------|------------|---------------------------|
@@ -92,6 +96,8 @@ Ref: "Reviews"."product_id" < "Products"."id"
 
 Ref: "Gallery"."product_id" < "Products"."id"
 
+***
+
 | Product_Categories | Data Types | Constraints               |
 |--------------------|------------|---------------------------|
 | id                 | integer    | [pk, increment, not null] |
@@ -99,6 +105,8 @@ Ref: "Gallery"."product_id" < "Products"."id"
 | category           | text       |                           |
 
 Ref: "Products"."category" > "Product_Categories"."id"
+
+***
 
 | Custom_Orders                      | Data Types | Constraints              |
 |------------------------------------|------------|--------------------------|
@@ -116,6 +124,8 @@ Ref: "Custom_Orders"."options" < "Custom_Options"."id"
 
 Ref: "Custom_Options"."color_ids" > "Colors"."id"
 
+***
+
 | Custom_Options | Data Types | Constraint                |
 |----------------|------------|---------------------------|
 | id             | integer    | [pk, increment, not null] |
@@ -127,12 +137,16 @@ Ref: "Custom_Options"."color_ids" > "Colors"."id"
 | air_brushing   | boolean    | [not null]                |
 | logo_image     | text       |                           |
 
+***
+
 | Colors     | Data Types | Constraints               |
 |------------|------------|---------------------------|
 | id         | integer    | [pk, increment, not null] |
 | name       | text       | [not null]                |
 | extra_cost | integer    | [not null]                |
 
+
+***
 
 | Types       | Data Types | Constraits                |
 |-------------|------------|---------------------------|
