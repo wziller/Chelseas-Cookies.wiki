@@ -30,13 +30,10 @@ Flask was an easy choice to make for the Chelsea's Cookies server. The simple da
 PostgreSQL
 PostgreSQL was the database of choice because it is simple to work with, and is easily manipulated using Sequelize.
 
-Sequelize
-Sequelize was the ORM of choice for Chelsea's Cookies because of how nicely it integrates with PostgreSQL. All table management and data seeding was handled neatly and simply by way of Sequelize.
-
 AWS S3
-Amazon Web Services S3 was used to allow users to upload both songs and images to be used on JamOut.
+Amazon Web Services S3 was used to allow users to upload image.
 
 Faker
 The Python faker library was used extensively to create users for JamOut.
 
-Conclusion and Next Steps
+
